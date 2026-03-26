@@ -1,4 +1,5 @@
-import java.util.Scanner;
+package Array;
+
 public class MinElementInArray {
     public static void main(String[] args){
         int[] arr={10,-9,12,45};

@@ -1,3 +1,5 @@
+package Array;
+
 import java.util.Scanner;
 public class outputandinputarray{
     public static void main(String[] args) {

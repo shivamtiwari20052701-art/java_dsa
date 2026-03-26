@@ -1,6 +1,5 @@
+package Array;
 
-
-import java.util.Arrays;
 public class SortArrayBuiltIn {
     public static void main(String[] args){
         //sort:-ascending order

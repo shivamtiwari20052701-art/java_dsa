@@ -1,4 +1,5 @@
-import java.util.Arrays;
+package Array;
+
 public class SearchInArray {
     public static void main(String[] args){
         int[] arr={2,4,6,3,8,7};

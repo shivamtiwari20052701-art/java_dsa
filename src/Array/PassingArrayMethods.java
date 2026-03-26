@@ -1,4 +1,5 @@
-import java.util.*;
+package Array;
+
 public class PassingArrayMethods {
     public static void  main(String[] args){
         int[] x={4,23,45,26};

@@ -1,3 +1,5 @@
+package Array;
+
 import java.util.Scanner;
 public class exercise1 {
     //Q:1>take three numbers from the user and print their average.

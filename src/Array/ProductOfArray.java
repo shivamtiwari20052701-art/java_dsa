@@ -1,4 +1,5 @@
-import java.util.Arrays;
+package Array;
+
 public class ProductOfArray {
     public static void main(String[] args){
         int[] arr={3,4,6,7,9,8};

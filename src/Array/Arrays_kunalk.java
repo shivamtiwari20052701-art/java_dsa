@@ -1,3 +1,5 @@
+package Array;
+
 import java.util.*;
 public class Arrays_kunalk {
     public static void main( String[] args) {

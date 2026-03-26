@@ -1,4 +1,5 @@
-import java.util.*;
+package Array;
+
 public class patterns {
     public static void main(String[] args) {
 //  pattern:1-->      int m=4;

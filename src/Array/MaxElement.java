@@ -1,5 +1,4 @@
-import java.util.*;
-import java.util.Arrays;
+package Array;
 
 public class MaxElement {
     public static void main(String[] args) {
